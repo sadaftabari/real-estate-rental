@@ -1,5 +1,5 @@
 import { getHouseById } from "@/src/services/getHouseById";
-import { HouseReserveFlow } from "../../HouseReserveDetails/HouseReserveFlow";
+import { HouseReserveFlow } from "../../../../components/organisms/house-reserve-details/HouseReserveFlow";
 
 interface IPageProps {
     params: Promise<{ id: string }>;
