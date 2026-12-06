@@ -73,26 +73,26 @@ async function HouseReserveContent({ searchParams }: IPageProps) {
         maxArea: getNumber(params.maxArea),
     };
 
-    return (
-        <div className="mt-10 flex flex-col lg:h-[calc(100dvh-40px)] lg:overflow-hidden mt-20">
-            <div className="flex flex-col gap-6 lg:min-h-0 lg:flex-1">
-                <div className="shrink-0">
-                    <FilterTop
-                        filters={filters}
-                        locations={locationsResponse.data}
-                        categories={categoriesResponse.data}
-                    />
-                </div>
+return (
+  <div className="mx-auto mt-20 flex w-full max-w-[1600px] flex-col px-4 py-8 sm:px-6 lg:overflow-hidden lg:px-8">
+    <div className="flex flex-col gap-6 lg:min-h-0 lg:flex-1">
+      <div className="shrink-0">
+        <FilterTop
+          filters={filters}
+          locations={locationsResponse.data}
+          categories={categoriesResponse.data}
+        />
+      </div>
 
-                <div className="lg:min-h-0 lg:flex-1 bg-[#303030]">
-                    <MainPart
-                        filters={filters}
-                        categories={categoriesResponse.data}
-                    />
-                </div>
-            </div>
-        </div>
-    );
+      <div className="flex flex-col rounded-3xl bg-[#303030] lg:min-h-0 lg:flex-1 lg:overflow-hidden">
+        <MainPart
+          filters={filters}
+          categories={categoriesResponse.data}
+        />
+      </div>
+    </div>
+  </div>
+);
 }
 
 export default function HouseReserve({ searchParams }: IPageProps) {

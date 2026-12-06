@@ -288,8 +288,8 @@ export const FilterTop = ({
 
   return (
     <>
-      <div className="w-full bg-card-2">
-        <div className="mx-auto flex w-full max-w-[1440px] flex-wrap items-center justify-between gap-4 rounded-3xl px-6 py-6">
+      <div className=" bg-card-2 max-w-[1440px] rounded-[22px]">
+        <div className="mx-auto flex w-full  flex-wrap items-center justify-between gap-4  p-3  ">
           <div className="hidden w-2/3 gap-4 md:flex">
             <Filters {...filterProps} />
           </div>

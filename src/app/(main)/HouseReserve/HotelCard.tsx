@@ -14,7 +14,7 @@ const HotelCard = ({ house }: HotelCardProps) => {
     return (
         <article
             dir="rtl"
-            className="flex w-full flex-col gap-5 border-b border-gray-700 bg-[#303030] p-5 text-white md:flex-row md:items-center md:gap-6 md:px-8 md:py-5"
+            className="flex w-full flex-col gap-5 border-b border-gray-700 bg-[#303030] p-5 text-white md:flex-row md:items-center md:gap-6 md:px-8 md:py-1"
         >
             <div className="relative h-40 w-full shrink-0 overflow-hidden rounded-2xl border-2 border-lime-400 md:h-[138px] md:w-[148px]">
               
